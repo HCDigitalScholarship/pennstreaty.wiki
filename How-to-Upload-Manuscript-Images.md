@@ -8,4 +8,4 @@ b. As you can see, the page number consists of an underscore followed by three d
 
 c. In most cases, the manuscript ID will already be in the name of the image, but the page number part of the name will be formatted incorrectly.  For example, if the name of an image says “SW_Sutcliff_Page_004.jpg”, then the name should be “SW_Sutcliff_004.jpg”
 
-3. The folder that the images need to be moved to is: QI/static/img
+The folder that the images need to be moved to is: QI/static/img
