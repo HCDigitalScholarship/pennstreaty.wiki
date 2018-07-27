@@ -16,8 +16,10 @@ This page includes people who have contributed to this project.
 ## Transcribed Manuscripts:localhost:8000/manuscripts
 One of the major features of this project is to view transcribed manuscripts in our database. Each link on the manuscript page will direct you to the first page of a manuscript. 
 * The metadata of the manuscript is included in the first fieldset box.
-* To jump to other pages of this manuscript, type in the pagenumber and hit `Enter` key or click `Go` button. * The search bar on this page is not functioning at current. 
-* Within the right column, the text of the transcribed manuscript pages is displayed. Clicking the links within the text should give you small popover boxes which include overview infotmation about person/orgnization/place, and links to individual page of person/orgnization/place with more detailed information.
+* To jump to other pages of this manuscript, type in the page number and hit `Enter` key or click the `Go` button. * The search bar on this page is not functioning at current. 
+* Within the right column, the text of the transcribed manuscript pages is displayed. Clicking the links within the text should give you small popover boxes which include overview information about person/organization/place, and links to an individual page of person/organization/place with more detailed information.
+**IMPORTANT!!
+To let the popover pop up, for each text,  you need to click a link first, then click somewhere else on this page, and click the link again. The popover window will display on the second time, and it will work fine for all clicks on this text later.**
 
 ## Quakers and Indians: localhost:8000/profiles/
 This page is a kind of boring DataTables view of the people, places, and organizations that are available in the current database.  You can download PDF, CSV and Excel of the database by the row of buttons before the datatable. To see and learn more about the current database, both Mike and Laurie should have accounts and be able to create a new one for you in the localhost: 8000/admin page.
