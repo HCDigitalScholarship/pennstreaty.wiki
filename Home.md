@@ -1,12 +1,21 @@
-Welcome to the QI wiki!
+# Welcome to the QI wiki!
 
-Topics Included in the QI Wiki:
+## Topics Included in the QI Wiki:
 
-[QI Site Map Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Site-Map-Explanation)
+### [QI Site Map Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Site-Map-Explanation)
 
-[How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
+### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
 
-[About StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/About-StoryMapJS)
+### [Structure]
+#### Forms.py
+#### Models.py
+#### Admin.py
+
+### [Features on this site:]
+
+#### [About StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/About-StoryMapJS)
+
+### Issues and Suggested to-do list (
 
 
 
