@@ -15,7 +15,7 @@
 
 #### [About StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/About-StoryMapJS)
 
-### Issues and Suggested to-do list (
+### [Issues and Suggested to-do list] (https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
 
 
 
