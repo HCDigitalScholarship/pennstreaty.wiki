@@ -8,6 +8,10 @@ The popover which displays information about people, places, and organization mo
  to let the popover pop up, for each text,  you need to click a link first, then click somewhere else on this page, and click the link again. The popover window will display on the second time, and it will work fine for all clicks on this text later.
 
 * Search within a specific manuscript
+First, the Modal Box which holds the result of `Search` disappears after a few seconds once the page finishes loading. Second, hopefully, the result of `Search` would also include which line the searched text is located.(See ticha as an example, or GoogleBook Search)
+
+* Texts of Manuscript Pages
+The CSS style of texts of manuscript pages is not consistent. The style for the display of manuscript texts is defined by the css style of <p> class. However, for some reasons which I don't know, when XML files are imported and transformed into HTML files  <p> and </p> tags are not enclosed correctly. I don't know which the problematic file is, `srv/QI/QI/transform.xslt`, `srv/QI/QI/management/commands/new_XML_to_HTML.py`.
 
 * CSS for navigation bar:
 In Internet Explorer, at least on my computer, it dose not have problems mapgallery page. However, in Chrome, after you click a picture, the navigation bar will be on top of the overlay which holds the picture. 
