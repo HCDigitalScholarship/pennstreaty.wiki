@@ -5,11 +5,14 @@ This is just a general homepage with a lot of Latin, lorem ipsum text
 
 ## Journeys
 ### Travel Routes: localhost:8000/travelRoutes
-
+StoryMaps are listed on this page. StoryMaps enable readers to track the routes of travelers and the corresponding text in the manuscripts.
 ### Map Gallery: localhost:8000/mapgallery
-
+This page holds manuscript maps and printed maps showing the roads and the distances between Quaker meeting houses.
 ### Overview Maps: localhost:8000/overviewmap_traveler
-
+This page includes three overview maps:
+* Organized by Travelers: a collection of the places that the Quaker travelers either stayed at or passed through. 
+* Organized by Date: the routes the Quakers traveled over time. 
+* Organized by Popular Locations: This map shows how many pins there are in each area
 
 ## Explore
 ### Transcribed Manuscripts: localhost:8000/manuscripts
