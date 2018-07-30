@@ -7,3 +7,6 @@ https://media.knightlab.com/StoryMapJS/demo/demo.json
 This page is helpful in explaining how to go about embedding your own StoryMap in your own web page:
 
 https://storymap.knightlab.com/advanced/
+
+[python XML]
+[python xlrd]
