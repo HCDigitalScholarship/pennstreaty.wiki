@@ -1,0 +1,1 @@
+This page should give you a very detailed explanation on which templates points to which page on the website.
