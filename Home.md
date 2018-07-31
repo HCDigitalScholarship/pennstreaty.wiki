@@ -7,16 +7,9 @@
 ### Upload Files
 #### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
 
-### [Structure of QI]
-#### Basic Django files:
-#### Forms.py
-#### Models.py
-#### Admin.py
-#### Templates
-##### templates for customized Admin
-##### 
-
-### [Features on this site:]
+### [QI Admin] 
+### [Templates Explanation] 
+### Features on this site
 #### [Search in the whole project]
 #### [Search within one manuscript]
 #### [StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/About-StoryMapJS)
