@@ -9,7 +9,7 @@
 #### [Search in the whole project](https://github.com/HCDigitalScholarship/QI/wiki/Search-for-the-whole-project)
 #### [Search within one manuscript](https://github.com/HCDigitalScholarship/QI/wiki/Search-within-one-manuscript)
 #### [StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/StoryMapJS-in-QI)
-#### [OverviewMaps]
+#### [OverviewMaps](https://github.com/HCDigitalScholarship/QI/wiki/OverviewMaps)
 ### Upload Files
 #### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
 ### [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
