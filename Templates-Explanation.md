@@ -7,7 +7,7 @@ Templates for this project are all under `\templates` directory
    `indexheader.html` includes a slightly different picture to the one in `header.html`. `indexheader.html` is only for our homepage, other pages include `header.html`
 * `map_legend.html`<br/>
    ***select a person*** section on the Overviewmap by Traveler
-[[images/map_legend.PNG]]
+      [[images/map_legend.png]]
 * `manuscirpts.html`
 * `viewpage.html`
      JavaScript file included: `/static/js/cornplanter2.js` for popover feature
