@@ -12,7 +12,7 @@
 #### [OverviewMaps](https://github.com/HCDigitalScholarship/QI/wiki/OverviewMaps)
 ### Upload Files
 #### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
-### [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
+## [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
 
 
 
