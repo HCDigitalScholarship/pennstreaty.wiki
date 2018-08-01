@@ -8,23 +8,33 @@ Templates for this project are all under `\templates` directory
 * `map_legend.html`<br/>
    ***select a person*** section on the Overviewmap by Traveler<br/>
       [[images/map_legend.PNG]]
-* `manuscirpts.html`
-* `viewpage.html`
-     JavaScript file included: `/static/js/cornplanter2.js` for popover feature
-* `profiles.html`
+* `manuscirpts.html`<br/>
+ http://159.203.172.178/manuscripts/
+* `viewpage.html`<br/>
+     JavaScript file included: `/static/js/cornplanter2.js` for popover feature<br/>
+http://159.203.172.178/page/SW_JC1797_001
+[[images/viewpage.PNG]]
+* `profiles.html`<br/>
+http://159.203.172.178/profiles
 * `org_detail.html`, `place_detail.html` and `person_detail.html`<br/>
-   Details of organizations, place, and person. `organizations.html` and`place.html` is not used.
-* `transcribe.html`
+   Details of organizations, place, and person. `organizations.html` and `place.html` is not used.
+* `transcribe.html`<br/>
+http://159.203.172.178/transcribe
 * `transcribe_detail.html`
-    JavaScript file included: `/static/js/cornplanter3.js`
+    JavaScript file included: `/static/js/cornplanter3.js`<br/>
+http://159.203.172.178/transcribepage/HC11_21149_001
 * StoryMapJS
-    * `list_of_storymaps.html`
+    * `list_of_storymaps.html`<br/>
+http://159.203.172.178/travelRoutes/
     * `/story_maps`folder <br/>
-        template for each StoryMaps
+        template for each StoryMaps<br/>
+http://159.203.172.178/travelRoutes/SW_WH1793/
 * Admin templates
    * for **Review unapproved transcriptions**
-        * `review_transcription_list.html`
-        * `review_transcription.html`
+        * `review_transcription_list.html`<br/>
+http://159.203.172.178/admin/review_transcriptions/
+        * `review_transcription.html`<br/>
+        [[images/review_transcription.PNG]]
    * `/admin` folder
       I think other templates for Admin are here, I have not worked in this folder.
 * Search templates
