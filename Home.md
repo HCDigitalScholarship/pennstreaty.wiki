@@ -3,6 +3,7 @@
 ### [QI Site Map Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Site-Map-Explanation)
 ### [QI Admin](https://github.com/HCDigitalScholarship/QI/wiki/QI-Admin)
 ## For Developers
+### [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
 ### [Templates Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Templates-Explanation)
 ### [XSLT in QI](https://github.com/HCDigitalScholarship/QI/wiki/XSLT-in-QI)
 ### Features on this site
@@ -12,7 +13,7 @@
 #### [OverviewMaps](https://github.com/HCDigitalScholarship/QI/wiki/OverviewMaps)
 ### Upload Files
 #### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
-## [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
+
 
 
 
