@@ -6,7 +6,7 @@ Templates for this project are all under `\templates` directory
 * `indexheader.html` & `header.html`<br/>
    `indexheader.html` includes a slightly different picture to the one in `header.html`. `indexheader.html` is only for our homepage, other pages include `header.html`
 * `map_legend.html`<br/>
-   ***select a person*** section on the Overviewmap by Traveler
+   ***select a person*** section on the Overviewmap by Traveler<br/>
       [[images/map_legend.PNG]]
 * `manuscirpts.html`
 * `viewpage.html`
