@@ -5,6 +5,7 @@
 ### [QI Admin] 
 ## For Developers
 ### [Templates Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Templates-Explanation)
+### [XSLT in QI]
 ### Features on this site
 #### [Search in the whole project](https://github.com/HCDigitalScholarship/QI/wiki/Search-for-the-whole-project)
 #### [Search within one manuscript](https://github.com/HCDigitalScholarship/QI/wiki/Search-within-one-manuscript)
