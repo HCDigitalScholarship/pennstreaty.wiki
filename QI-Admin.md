@@ -8,5 +8,5 @@ Admin of QI, besides using Django-built in features, includes three custom featu
   
    If there are multiple version of transcription for one page, the older version of transcription which you have approved before will be highlighted with red, and the newly submitted transcription will be highlighted with green.
 ### Covert XML document into pages connected to a manuscript
-Whenever you make changes in `transform.xslt`, to see your changes, you will need to import the XML file for manuscripts.
+Whenever you make changes in `transform.xslt`, to see the changes, you will need to import the XML file for manuscripts from here.
 ### Add a StoryMap from an XML file
