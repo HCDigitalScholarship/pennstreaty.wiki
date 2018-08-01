@@ -1,6 +1,5 @@
-# Welcome to the QI wiki!
-# Topics Included in the QI Wiki:
-
+## Welcome to the QI wiki!
+## Topics Included in the QI Wiki:
 ### [QI Site Map Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Site-Map-Explanation)
 ### [QI Admin](https://github.com/HCDigitalScholarship/QI/wiki/QI-Admin)
 ## For Developers
