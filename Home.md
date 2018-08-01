@@ -2,7 +2,7 @@
 # Topics Included in the QI Wiki:
 
 ### [QI Site Map Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Site-Map-Explanation)
-### [QI Admin] (https://github.com/HCDigitalScholarship/QI/wiki/QI-Admin)
+### [QI Admin](https://github.com/HCDigitalScholarship/QI/wiki/QI-Admin)
 ## For Developers
 ### [Templates Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Templates-Explanation)
 ### [XSLT in QI]
