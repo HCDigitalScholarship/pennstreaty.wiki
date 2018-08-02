@@ -11,7 +11,7 @@
 #### [Search within one manuscript](https://github.com/HCDigitalScholarship/QI/wiki/Search-within-one-manuscript)
 #### [StoryMapsJS](https://github.com/HCDigitalScholarship/QI/wiki/StoryMapJS-in-QI)
 #### [OverviewMaps](https://github.com/HCDigitalScholarship/QI/wiki/OverviewMaps)
-#### Conver XML files 
+#### Convert XML files 
 ### Upload Files
 #### [How to Upload Manuscript Images](https://github.com/HCDigitalScholarship/QI/wiki/How-to-Upload-Manuscript-Images) 
 
