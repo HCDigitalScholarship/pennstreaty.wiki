@@ -19,3 +19,5 @@ The CSS style of texts of manuscript pages is not consistent. The style for the 
 
 - [ ] CSS for navigation bar:<br/>
 In Internet Explorer, at least on my computer, it dose not have problems mapgallery page. However, in Chrome, after you click a picture, the navigation bar will be on top of the overlay which holds the picture. 
+
+- [ ] PDF output:
