@@ -12,6 +12,7 @@ The Modal Box which holds the result of `Search` disappears after a few seconds 
 - [ ] Popover functionality:<br/>
 The popover which displays information about people, places, and organization mostly work on this application. But the current problem is:
  to let the popover pop up, for each text,  you need to click a link first, then click somewhere else on this page, and click the link again. The popover window will display on the second time, and it will work fine for all clicks on this text later.
+I also notice strange behavior for SW_JC1797, especially on page 3.
 
 
 - [ ] Texts of Manuscript Pages<br/>
