@@ -18,7 +18,5 @@ I also notice strange behavior for SW_JC1797, especially on page 3.
 - [ ] Texts of Manuscript Pages<br/>
 The CSS style of texts of manuscript pages is not consistent. The style for the display of manuscript texts is defined by the css style of <p> class. However, for some reasons which I don't know, when XML files are imported and transformed into HTML files  <p> and </p> tags are not enclosed correctly. I don't know which the problematic file is, `srv/QI/QI/transform.xslt`, `srv/QI/QI/management/commands/new_XML_to_HTML.py`.
 
-- [ ] CSS for navigation bar:<br/>
-In Internet Explorer, at least on my computer, it dose not have problems mapgallery page. However, in Chrome, after you click a picture, the navigation bar will be on top of the overlay which holds the picture. 
-
 - [ ] PDF output:
+It has mostly been set up, but need to work on the templates, linebreaks, and citations
