@@ -11,7 +11,7 @@ Templates for this project are all under `\templates` directory
 * `manuscirpts.html`<br/>
  http://159.203.172.178/manuscripts/
 * `viewpage.html`<br/>
-     JavaScript file included: `/static/js/cornplanter2.js` for popover feature<br/>
+     JavaScript file included: `/static/js/newcornplanter2.js` for popover feature<br/>
 http://159.203.172.178/page/SW_JC1797_001
 [[images/viewpage.PNG]]
 * `profiles.html`<br/>
