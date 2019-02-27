@@ -6,6 +6,7 @@
 ### [Issues and Suggested to-do list](https://github.com/HCDigitalScholarship/QI/wiki/Issues-and-Suggested-to-do-list)
 ### [Templates Explanation](https://github.com/HCDigitalScholarship/QI/wiki/Templates-Explanation)
 ### [XSLT in QI](https://github.com/HCDigitalScholarship/QI/wiki/XSLT-in-QI)
+### [CSS and Javascript](https://github.com/HCDigitalScholarship/QI/wiki/CSS-and-Javascripts)
 ### Features on this site
 #### [Search in the whole project](https://github.com/HCDigitalScholarship/QI/wiki/Search-for-the-whole-project)
 #### [Search within one manuscript](https://github.com/HCDigitalScholarship/QI/wiki/Search-within-one-manuscript)
